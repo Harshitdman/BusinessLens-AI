@@ -1,0 +1,9 @@
+Date,Invoice_No,Product,Category,Qty,Purchase_Price,Selling_Price,Total_Sale,Customer,Supplier,Payment_Status,Paid_Amount,Due_Amount,Due_Date,Stock_Qty
+2026-12-01,INV-201,Aashirvaad Atta 10kg,Staples,20,385,450,9000,Mahesh Kirana Store,ITC Wholesale,Paid,9000,0,,35
+2026-12-03,INV-202,Fortune Mustard Oil 1L,Oils & Ghee,30,142,172,5160,Sharma Provision Store,Adani Wilmar Dist,Pending,0,5160,2026-12-10,5
+2026-12-05,INV-203,India Gate Basmati Rice 5kg,Staples,15,495,600,9000,Annapurna Caterers,KRBL Depot,Paid,9000,0,,22
+2026-12-07,INV-204,Amul Butter 500g,Dairy,18,262,245,4410,New Bombay Bakery,Amul Dairy Agency,Paid,4410,0,,12
+2026-12-09,INV-205,Tata Salt 1kg,Staples,50,21,28,1400,Walk-in Retail,Tata Consumer Dist,Paid,1400,0,,4
+2026-12-11,INV-206,Red Label Tea 500g,Beverages,24,228,280,6720,Patel Traders,HUL Wholesale,Partial,3000,3720,2026-12-15,18
+2026-12-11,INV-206,Red Label Tea 500g,Beverages,24,228,280,6720,Patel Traders,HUL Wholesale,Partial,3000,3720,2026-12-15,18
+2026-12-14,INV-207,Surf Excel Matic 2kg,Home Care,16,360,440,7040,Laxmi Supermarket,HUL Wholesale,Paid,7040,0,,20

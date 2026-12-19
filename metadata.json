@@ -1,0 +1,6 @@
+{
+  "name": "VyaparLens AI",
+  "description": "Your Business Data Speaks. AI Understands. Turn Excel and CSV business data into Hindi, Hinglish, and English insights, profit intelligence, alerts, and actionable decisions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
